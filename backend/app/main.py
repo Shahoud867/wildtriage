@@ -8,6 +8,8 @@ from app.core.logging import configure_logging
 from app.db.session import session_factory
 
 
+import utils.transport
+import utils.session
 def create_app() -> FastAPI:
     settings = get_settings()
     configure_logging(settings.env)
