@@ -11,7 +11,6 @@ node_modules/
 frontend/dist/
 
 # Local config and data (never commit secrets or raw data)
-.env
 var/
 
 # Raw datasets and downloads — never commit; back up separately
@@ -49,3 +48,4 @@ research/smoke/sa_fari_cache/
 # Third-party clones
 third_party/*
 !third_party/README.md
+config.bat
